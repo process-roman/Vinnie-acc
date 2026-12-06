@@ -69,7 +69,7 @@ function showLiked() {
 
 function showCount(count) {
   if (typeof count !== 'number') return;
-  countLine.innerHTML = `<strong>${count.toLocaleString('en-US')}</strong> people want Vinnie. Capiche?`;
+  countLine.innerHTML = `<strong>${count.toLocaleString('en-US')}</strong> people want Vinnie on Android. Capiche?`;
 }
 
 async function callLikes(method) {

@@ -101,6 +101,50 @@ h1 span {
   background: var(--ink);
 }
 
+/* The App Store button: black, like Apple's own badge, with the site's chunky bottom edge. */
+.store-badge {
+  display: inline-flex;
+  flex-direction: column;
+  margin-top: 26px;
+  padding: 10px 26px 9px 22px;
+  border: 2px solid #000;
+  border-bottom-width: 6px;
+  border-radius: 12px;
+  background: #000;
+  color: #fff;
+  line-height: 1.05;
+  text-decoration: none;
+}
+
+.store-badge:hover {
+  background: #222;
+}
+
+.store-badge:active {
+  transform: translateY(3px);
+  border-bottom-width: 3px;
+}
+
+.store-badge:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.store-small {
+  font:
+    600 12px Inter,
+    system-ui,
+    sans-serif;
+}
+
+.store-big {
+  font:
+    700 26px Inter,
+    system-ui,
+    sans-serif;
+  letter-spacing: -0.5px;
+}
+
 .like {
   margin-top: 26px;
 }
